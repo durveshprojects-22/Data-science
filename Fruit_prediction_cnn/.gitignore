@@ -17,3 +17,8 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 .venv/
+
+# Secrets and OS files
+.env
+.DS_Store
+Thumbs.db
