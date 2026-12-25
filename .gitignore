@@ -1,0 +1,29 @@
+# Fruit CNN datasets and downloaded archives
+/fruits_dataset/
+/fruits/
+/GroceryStoreDataset/
+*.zip
+*.csv
+
+# Training checkpoints, predictions and evaluation results
+/outputs/
+/fruit_run/
+/external_results/
+*.keras
+*.h5
+*.npz
+/class_names.json
+/run.json
+
+# Local Python environments and notebook checkpoints
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local credentials and operating system files
+.env
+kaggle.json
+Thumbs.db
+.DS_Store

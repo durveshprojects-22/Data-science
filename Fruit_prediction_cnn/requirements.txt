@@ -1,0 +1,11 @@
+# Fruit CNN training and external evaluation (Google Colab)
+# Use the Colab runtime for google.colab.files and Git.
+# Install missing dependencies with %pip install -r requirements.txt
+tensorflow
+numpy
+pandas
+Pillow
+matplotlib
+seaborn
+scikit-learn
+tqdm

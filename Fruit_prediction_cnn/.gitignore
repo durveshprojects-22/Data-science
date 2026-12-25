@@ -1,0 +1,19 @@
+# Datasets and generated outputs
+/fruits/
+/fruits_dataset/
+/data/
+/GroceryStoreDataset/
+/outputs/
+
+# File extensions
+*.zip
+*.csv
+*.keras
+*.h5
+*.npz
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
