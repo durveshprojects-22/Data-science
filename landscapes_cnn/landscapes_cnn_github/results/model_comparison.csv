@@ -1,0 +1,4 @@
+Model,Parameters,Accuracy,Precision,Recall,F1 Score,Incorrect Predictions
+Baseline CNN,101894,0.8322,0.8337,0.8337,0.8323,503
+Improved CNN,1064934,0.8799,0.8811,0.8831,0.8812,360
+EfficientNetV2B0,5926998,0.9236,0.9264,0.9260,0.9254,229

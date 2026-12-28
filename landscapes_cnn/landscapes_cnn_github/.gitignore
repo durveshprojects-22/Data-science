@@ -1,0 +1,54 @@
+# Landscapes CNN — place in landscapes_cnn/ alongside README.md.
+# Keep the shared projects/.gitignore in place.
+
+# Original images, extracted Kaggle folders and Colab exports
+/dataset/
+/datasets/
+/data/
+seg_train/
+seg_test/
+seg_pred/
+landscapes_cnn_export*/
+*.zip
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+
+# Trained weights and local checkpoints
+/models/
+/checkpoints/
+*.keras
+*.h5
+*.ckpt
+*.ckpt.*
+/logs/
+
+# Exported results: publish only the comparison and final confusion matrix.
+# Ignore the contents, not the folders, so Git can apply the two exceptions.
+/results/*
+!/results/model_comparison.csv
+/plots/*
+!/plots/final_confusion_matrix.png
+
+# Original Colab download and local notebook state
+intel_landscapes.ipynb
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+
+# Local credentials, editor and OS files
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+kaggle.json
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
